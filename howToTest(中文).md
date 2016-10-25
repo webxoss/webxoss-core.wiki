@@ -1,0 +1,33 @@
+## 测试地址
+
+⚡️ [test.webxoss.com](http://test.webxoss.com/)
+
+## 测试方法
+
+打开上面的网址，你可以看到一个标题为「Server」的标签页，它就是我们的服务器啦。  
+点击2次 `newClient` 来创建2个客户端。(注意，只有通过点击按钮产生的标签页与服务器有通信，刷新页面就相当于掉线了。成功与服务器通信，标题会变成 `Client <n>` )  
+之后，你就可以用那2个客户端来对战了:v:。
+
+## 用控制台作弊
+
+在服务器(「Server」标签页)中，按`F12`打开控制台。  
+🐞 常用的测试代码：
+
+```javascript
+game = roomManager.rooms[0].game; // 获得第一个房间的游戏对象。请在open之后调用。
+game.turnPlayer.lrig.level = 4; // 第一个回合就能升到任意等级分身。
+game.turnPlayer.enerCharge(12); // 上帝说，要有能量。
+game.turnPlayer.draw(5); // 上帝说，要有手牌。
+game.turnPlayer.getCard('侍从 T'); // 直接将想要的卡加入手牌。注意卡名要一字不差(建议复制粘贴)。
+game.turnPlayer.opponent.putCardToLifeClothZone('侍从 T'); // 直接将想要的卡加入生命护甲。`opponent`为取对手。
+```
+
+在执行这些代码后，服务器不会立即发送信息，请在客户端执行任意操作(比如点击召唤再取消)。
+
+## 定位错误
+
+建议在「Server」打开控制台，点击 `source` 标签，勾选下图按钮：
+
+![Pause on exceptions](http://p1.bpimg.com/567571/727bdb10628957ea.jpg)
+
+当游戏出错的时候，大概记录一下错误，截个图什么的。
