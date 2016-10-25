@@ -31,3 +31,8 @@ game.turnPlayer.opponent.putCardToLifeClothZone('侍从 T'); // 直接将想要�
 ![Pause on exceptions](http://p1.bpimg.com/567571/727bdb10628957ea.jpg)
 
 当游戏出错的时候，大概记录一下错误，截个图什么的。
+
+## 测试覆盖
+
+测试必须覆盖每一新张卡的每一个效果的每一个条件。  
+建议按照分身的类型，一次测一种分身。
