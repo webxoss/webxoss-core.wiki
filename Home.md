@@ -1,2 +1,2 @@
-* [怎么测试](howToTest_CN)
+* [怎么测试](howToTest(中文))
 * [how-to-test](howToTest)
