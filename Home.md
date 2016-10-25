@@ -1,1 +1,2 @@
-Welcome to the webxoss-core wiki!
+* [怎么测试](howToTest_CN)
+* [how-to-test](howToTest)
