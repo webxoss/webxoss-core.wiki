@@ -36,3 +36,7 @@ game.turnPlayer.opponent.putCardToLifeClothZone('侍从 T'); // 直接将想要�
 ![Pause on exceptions](http://p1.bpimg.com/567571/727bdb10628957ea.jpg)
 
 当游戏出错的时候，大概记录一下错误，截个图什么的。
+
+## 喵
+
+🐱 
