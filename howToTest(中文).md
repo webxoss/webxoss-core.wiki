@@ -28,6 +28,16 @@ game.turnPlayer.enerCharge(12); // 上帝说，要有能量。
 game.turnPlayer.draw(5); // 上帝说，要有手牌。
 game.turnPlayer.getCard('侍从 T'); // 直接将想要的卡加入手牌。注意卡名要一字不差(建议复制粘贴)。
 game.turnPlayer.opponent.putCardToLifeClothZone('侍从 T'); // 直接将想要的卡加入生命护甲。`opponent`为取对手。
+game.turnPlayer.ignoreLimitingOfArtsAndSpell = true; // 忽略技艺和魔法的限制。(与<虚无阎魔 乌莉丝>冲突)
+
+// 将LRIG废弃区的所有卡返回LRIG卡组。
+game.moveCards(game.turnPlayer.lrigTrashZone.cards,game.turnPlayer.lrigDeck);
+
+// 将LRIG废弃区的所有卡放置到LRIG下方，方便作为超越费用。
+game.moveCards(game.turnPlayer.lrigTrashZone.cards,game.turnPlayer.lrigZone,{ bottom: true });
+
+// 为回合玩家的所有SIGNI附上魅饰，注意卡组数量要不少于SIGNI数量。
+game.turnPlayer.signis.forEach(signi => game.turnPlayer.mainDeck.cards[0].charmTo(signi));
 ```
 
 在执行这些代码后，服务器不会立即发送信息，请在客户端执行任意操作(比如点击召唤再取消)。
