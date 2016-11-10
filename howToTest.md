@@ -9,10 +9,10 @@ It's recommended to test a LRIG at a time.
 
 ## How
 
-🔗Open the url above. You can see a tab 「Server」.  
-👉Click `newClient` twice to create 2 clients.  
-ℹ️(Notice: only those tabs created by clicking the button have connection with the server. Refreshing them will cause disconnection.)  
-✌️Then, just battle with yourself like in webxoss.com.
+🔗 Open the url above. You can see a tab 「Server」.  
+👉 Click `newClient` twice to create 2 clients.  
+ℹ️ (Notice: only those tabs created by clicking the button have connection with the server. Refreshing them will cause disconnection.)  
+✌️ Then, just battle with yourself like in webxoss.com.
 
 ## Cheating
 
