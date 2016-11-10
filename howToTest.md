@@ -42,7 +42,7 @@ game.moveCards(game.turnPlayer.lrigTrashZone.cards,game.turnPlayer.lrigZone,{ bo
 game.turnPlayer.signis.forEach(signi => game.turnPlayer.mainDeck.cards[0].charmTo(signi));
 ```
 
-⚠️ The server won't send any message until there comes client input. Therefore, you can't see any change after running the codes above. You can just click `Summon` on a SIGNI and then cancel it. So it works.
+⚠️ The server won't send any message until there comes client input. Therefore, you can't see any change after running codes above. You can click `Summon` on a SIGNI and then cancel it. So it works.
 
 ## Catch Errors
 
