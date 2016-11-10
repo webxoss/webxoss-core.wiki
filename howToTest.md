@@ -28,8 +28,8 @@ game.turnPlayer.lrig.level = 4; // So you can grow into any level.
 game.turnPlayer.enerCharge(12); // Want ener? Here it is.
 
 game.turnPlayer.draw(5); // No enough hands? Just draw some.
-game.turnPlayer.getCard('侍从 T'); // Get a card from your deck, enerZone, trashZone, etc.
-game.turnPlayer.opponent.putCardToLifeClothZone('侍从 T'); // Like above, but put into opponent's lifecloth.
+game.turnPlayer.getCard('WX01-051'); // Get a card from your deck, enerZone, trashZone, etc.
+game.turnPlayer.opponent.putCardToLifeClothZone('WX01-051'); // Like above, but put into opponent's lifecloth.
 game.turnPlayer.ignoreLimitingOfArtsAndSpell = true; // Ignore limiting of arts and spell.
 
 // Return all cards in LRIG trash zone to LRIG deck.
