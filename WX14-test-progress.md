@@ -1,4 +1,4 @@
-[How to test](../howToTest) [测试指南](../howToTest(中文))
+[How to test](./howToTest) [测试指南](./howToTest(中文))
 
 - [x] PR-276
 - [x] PR-279
