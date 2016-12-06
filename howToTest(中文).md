@@ -27,7 +27,7 @@ game.turnPlayer.lrig.level = 4; // 第一个回合就能升到任意等级分身
 game.turnPlayer.enerCharge(12); // 上帝说，要有能量。
 game.turnPlayer.draw(5); // 上帝说，要有手牌。
 game.turnPlayer.getCard('侍从 T'); // 直接将想要的卡加入手牌。注意卡名要一字不差(建议复制粘贴)。
-game.turnPlayer.opponent.putCardToLifeClothZone('侍从 T'); // 直接将想要的卡加入生命护甲。`opponent`为取对手。
+game.turnPlayer.opponent.putCardToLifeCloth('侍从 T'); // 直接将想要的卡加入生命护甲。`opponent`为取对手。
 game.turnPlayer.ignoreLimitingOfArtsAndSpell = true; // 忽略技艺和魔法的限制。(与<虚无阎魔 乌莉丝>冲突)
 
 // 将LRIG废弃区的所有卡返回LRIG卡组。
