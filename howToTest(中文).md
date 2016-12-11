@@ -1,6 +1,6 @@
 ## 测试地址
 
-⚡️ [test.webxoss.com](https://test.webxoss.com/)
+⚡️ [https://test.webxoss.com](https://test.webxoss.com/)
 
 ## 测试覆盖
 
