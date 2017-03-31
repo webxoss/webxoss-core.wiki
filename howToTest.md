@@ -1,6 +1,6 @@
 ## Address
 
-⚡️ [https://test.webxoss.com](https://test.webxoss.com/)
+⚡️ [test.webxoss.com](http://test.webxoss.com/)
 
 ## Coverage
 
