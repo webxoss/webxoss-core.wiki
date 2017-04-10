@@ -17,7 +17,7 @@ Note: You may got intercept tips in the first time, please check "always allow p
 - **grow!** - Grow the LRIG to max level
 - **draw** - Draw 5 cards
 - **ener charge** - Ener charge 5
-- Add specific **card** to **player**'s specific zone:
+- Add specific **card** to **player**'s specific **zone**:
   - Card: `wxid`, `pid` or `cid` e.g. wx15-032, 2057
   - Player:
     - `turn player` - Player in their turn
