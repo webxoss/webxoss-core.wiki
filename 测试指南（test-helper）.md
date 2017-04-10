@@ -11,6 +11,7 @@
 3. 点击 **Oben!**
 
 注意：第一次可能出现 「阻止弹出式窗口」 的提示，请勾选「始终允许显示」！
+
 ![阻止弹出式窗口](http://i4.buimg.com/1949/e420f5103b41cbb3.png)
 
 4. 点击按钮，使用对应功能
@@ -29,7 +30,7 @@
     - `ener zone`   能量区
     - `trash zone`  废弃区
 - **reset arts**    将lrig废弃区所有技艺卡返回lrig卡组
-- **ignore limit**  无视技艺卡和魔法卡的分身限制
+- **ignore limiting**  无视技艺卡和魔法卡的分身限制
 
 ## 定位错误
 
@@ -43,9 +44,10 @@
 
 Twitter: [@WEBXOSS](https://twitter.com/WEBXOSS)
 
-Github： [weboxss-core](https://github.com/webxoss/webxoss-core)
+Github: [weboxss-core](https://github.com/webxoss/webxoss-core)
 
 Mail: [webxoss@gmail.com](mailto:webxoss@gmail.com)
 
 ## 鱼
+
 🐠
