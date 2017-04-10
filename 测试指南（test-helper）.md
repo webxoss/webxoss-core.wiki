@@ -34,7 +34,14 @@
 
 ![Pause on exceptions](http://p1.bpimg.com/567571/727bdb10628957ea.jpg)
 
-当游戏出错的时候，大概记录一下错误，截个图什么的。
+## 反馈
+简单描述出错时的情况，可以附加上控制台的截图，通过以下方式反馈：
+
+Twitter: [@WEBXOSS](https://twitter.com/WEBXOSS)
+
+Github： [weboxss-core](https://github.com/webxoss/webxoss-core)
+
+Mail: [webxoss@gmail.com](mailto:webxoss@gmail.com)
 
 ## 鱼
 🐠
