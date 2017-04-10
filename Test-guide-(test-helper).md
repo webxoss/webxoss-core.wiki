@@ -10,7 +10,7 @@
 
 3. Click **Oben!**
 
-Note: You may got intercept tips in the first time, please check "always show pop-ups" like this:
+Note: You may see "Pop-ups blocked" in the first time, please check "always show pop-ups" like this:
 
 ![block pop-ups](http://i4.buimg.com/1949/c29d9beaf04f5f45.png)
 
