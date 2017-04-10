@@ -10,18 +10,18 @@
 
 3. Click **Oben!**
 
-Note: You may got intercept tips in the first time, please check "always allow popup" as follows:
+Note: You may got intercept tips in the first time, please check "always show pop-ups" like this:
 
-4. Use helper function by click specific button
+4. Use helper function by clicking the specific button
 
 - **grow!** - Grow the LRIG to max level
 - **draw** - Draw 5 cards
 - **ener charge** - Ener charge 5
 - Add specific **card** to **player**'s specific **zone**:
-  - Card: `wxid`, `pid` or `cid` e.g. wx15-032, 2057
+  - Card: `wxid`, `pid` or `cid` e.g. `wx15-032`, `2057`
   - Player:
-    - `turn player` - Player in their turn
-    - `opponent` - Turn player's opponent
+    - `turn player`
+    - `opponent`
   - Zone:
     - `hand`
     - `life cloth`
@@ -32,12 +32,12 @@ Note: You may got intercept tips in the first time, please check "always allow p
 
 ## Catch Errors
 
-Open console on 「Test page」 tab and click the following button:
+Open console (shortcut `F12`) on 「Test page」 tab and click the following button:
 
 ![Pause on exceptions](http://p1.bpimg.com/567571/727bdb10628957ea.jpg)
 
 ## Feedback
-You can give the problem a brief description (optional: screenshot of console), then feedback by the following:
+You can give the problem a brief description (optional: screenshot of console), then feedback by the following ways:
 
 Twitter: [@WEBXOSS](https://twitter.com/WEBXOSS)
 
