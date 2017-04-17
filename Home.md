@@ -1,2 +1,2 @@
-* [测试指南](howToTest(中文))
-* [how-to-test](howToTest)
+* [测试指南](测试指南（test-helper）)
+* [how-to-test](Test-guide-(test-helper))
