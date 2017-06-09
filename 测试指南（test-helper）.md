@@ -16,25 +16,25 @@
 
 4. 点击按钮，使用对应功能
 
-- **grow!**         将玩家的lrig升级到最高等级
-- **draw**          抽5张牌
-- **ener charge**   将卡组顶的5张牌放置到能量区
+- **grow!** 将玩家的 LRIG 升级到最高等级
+- **draw** 抽5张牌
+- **ener charge** 将卡组顶的5张牌放置到能量区
 - 添加指定 **卡牌** 到 **玩家** 的指定 **区域** ：
   - 卡牌：`wxid`、`pid`或`cid`，如：wx15-032, 2057
   - 玩家：
     - `turn player` 正在进行自己回合的玩家
-    - `opponent`    turn player的对手
+    - `opponent` 回合玩家的对手玩家
   - 区域：
-    - `hand`        手牌
-    - `life cloth`  生命护甲
-    - `ener zone`   能量区
-    - `trash zone`  废弃区
-- **reset arts**    将lrig废弃区所有技艺卡返回lrig卡组
-- **ignore limiting**  无视技艺卡和魔法卡的分身限制
+    - `hand` 手牌
+    - `life cloth` 生命护甲
+    - `ener zone` 能量区
+    - `trash zone` 废弃区
+- **reset arts** 将分身废弃区所有技艺卡返回分身卡组
+- **ignore limiting** 无视技艺卡和魔法卡的分身限制
 
 ## 定位错误
 
-建议在「测试页面」打开控制台，点击 `source` 标签，勾选下图按钮：
+建议在「测试页面」打开控制台(`ctrl+shift+j`)，点击 `source` 标签，勾选下图按钮：
 
 ![Pause on exceptions](http://p1.bpimg.com/567571/727bdb10628957ea.jpg)
 
