@@ -50,4 +50,4 @@ Before starting WEBXOSS project, I'd spent almost a month just thinking and thin
 
 *(If you are interested, try to build up your own effects system before continuing reading!)*
 
-Let's begin with the Types of Effects.
+Let's begin with the [Types of Effects](https://github.com/webxoss/webxoss-core/wiki/Types-of-Effects).
