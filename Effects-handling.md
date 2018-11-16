@@ -1,6 +1,6 @@
 # Effects handling
 
-Effects handling is the core subject of WIXOSS(and most of other card games), which accounts for over 90% of the game flow.
+Effects handling is a core topic of WIXOSS(and most of other card games), which accounts for over 90% of the game flow.
 
 As written in human readable language, you might think effects an easy deal at a glance. But things are not that simple if you dive deeper:
 
