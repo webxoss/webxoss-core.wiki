@@ -48,6 +48,6 @@ As written in human readable language, you might think effects an easy deal at a
 
 Before starting WEBXOSS project, I'd spent almost a month just thinking and thinking over these head-aching questions. Thank Mayu, I finally found out my answer -- *the effect system of WEBXOSS*.
 
-*(If you are interested, try to build up your own effects system before continuing reading!)*
+*(If you are interested, try to build up your own effect system before reading ahead!)*
 
 Let's begin with the [Types of Effects](https://github.com/webxoss/webxoss-core/wiki/Types-of-Effects).
