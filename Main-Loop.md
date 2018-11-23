@@ -40,10 +40,10 @@ A WEBXOSS game is initialized by calling `Game()` constructor. Once started, it 
 
 The loop starts with `phase.setup`, *deciding first hand player, giving initial hands and life bursts, etc*, then loops over phases(From `UpPhase` to `EndPhase` then switch player and back to `UpPhase`) infinitely, which was interrupted when:
 
-1. Requiring user input.
+1. Requiring user input;
 
     In WEBXOSS, a function call which requires user input was called an **async call**. When called, it pauses the loop until having received user input. We will discuss this in [Async Calls](https://github.com/webxoss/webxoss-core/wiki/Async-Calls).
 
-2. Calling `game.win()`;
+2. Calling `game.win()`.
 
     `game.win()` might be called anywhere. Once called, we break the loop, send messages to client, end the game.
