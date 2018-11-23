@@ -5,7 +5,7 @@
 <details>
   <summary>Image source</summary>
 
-  Using [plantuml](https://plantuml.com/)
+  Powered by [plantuml](https://plantuml.com/)
 
   ```plantuml
   @startuml
